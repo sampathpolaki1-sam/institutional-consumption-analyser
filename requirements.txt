@@ -1,0 +1,8 @@
+# Python dependencies for the Flask backend
+Flask==3.0.3
+Flask-Cors==4.0.1
+SQLAlchemy==2.0.31
+python-dotenv==1.0.1
+requests==2.31.0
+Flask-SQLAlchemy==3.1.1
+# If you use SQLite (default) no extra driver needed; if you switch to PostgreSQL, add psycopg2-binary

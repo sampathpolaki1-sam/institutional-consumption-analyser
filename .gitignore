@@ -1,0 +1,54 @@
+# Environment variables
+.env
+*.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+backend/database.db
+
+# Vercel
+.vercel
+.vercel/
+
+# Node.js
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+build/
+out/
+.next/
+.nuxt/
+
+# Python caching and environments
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+venv/
+.venv/
+env/
+ENV/
+backend/venv/
+
+# OS specific files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDEs/Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
